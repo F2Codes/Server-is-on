@@ -96,9 +96,9 @@ JavaScript 🖌️
 
 Created by: F2
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/F2Codes
 
-Telegram: @yourhandle
+Telegram: @F2DEV
 
 
 
